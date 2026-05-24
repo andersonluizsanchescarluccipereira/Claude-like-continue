@@ -1,0 +1,25 @@
+name: Local Architect AI
+version: 1.0.0
+schema: v1
+
+models:
+  - name: qwen-local
+    provider: openai
+    model: ../models/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf
+    apiBase: http://localhost:8080/v1
+    apiKey: local
+
+defaultModel: qwen-local
+
+tabAutocompleteModel:
+  name: qwen-local
+  provider: openai
+  model: ../models/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf
+  apiBase: http://localhost:8080/v1
+  apiKey: local
+
+context:
+  - provider: code
+  - provider: docs
+  - provider: diff
+  - provider: terminal
