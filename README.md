@@ -1,6 +1,7 @@
 # 🤖 Demo Claude-like
 
 Um projeto completo de demonstração de um sistema Claude-like (similar ao Claude da Anthropic) que combina um backend Java moderno com o motor de inferência de LLM **llama.cpp**, permitindo executar modelos de linguagem de forma local e eficiente.
+Observação vai precisar baixa llama.cpp e  modelo `qwen2.5-coder-1.5b-instruct-q4_k_m.gguf`
 
 ## 📋 Visão Geral do Projeto
 
